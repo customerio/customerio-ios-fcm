@@ -1,5 +1,8 @@
 # Customer.io Firebase Wrapper SDK for iOS
 
+> [!WARNING]
+> `CioFirebaseWrapper` 5.3.2 is the last version published as a CocoaPods pod, and it gets no further fixes. CocoaPods trunk stops accepting new versions on December 2, 2026, so later versions ship only in the customerio-ios Swift package. If you install `CioFirebaseWrapper` with CocoaPods, move to Swift Package Manager with the [CocoaPods to Swift Package Manager guide](https://github.com/customerio/customerio-ios/blob/main/docs/migrate-cocoapods-to-spm.md).
+
 > [!IMPORTANT]
 > From customerio-ios [5.0.0](https://github.com/customerio/customerio-ios/releases/tag/5.0.0), the FCM adapter `CioFirebaseWrapper` ships in [customerio-ios](https://github.com/customerio/customerio-ios), versioned with the SDK. On customerio-ios 5.0 or later, install it from there:
 >
